@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="typeO banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070f"/><stop offset="1" stop-color="#0f1b3d"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1e2a52" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)" opacity=".6"/>
+  <g transform="translate(150 150)" fill="none" stroke="url(#glow)" stroke-width="6">
+    <path d="M0 -85 L74 -42 V42 L0 85 L-74 42 V-42 Z"/>
+  </g>
+  <text x="270" y="150" fill="#e6ecff" font-family="Segoe UI, system-ui, sans-serif" font-size="72" font-weight="700" letter-spacing="2">typeO</text>
+  <text x="272" y="200" fill="#8a96c2" font-family="Segoe UI, system-ui, sans-serif" font-size="26">One line about what typeO does</text>
+  <rect x="272" y="222" width="320" height="4" rx="2" fill="url(#glow)"/>
+</svg>

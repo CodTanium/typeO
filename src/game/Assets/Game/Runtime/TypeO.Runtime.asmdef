@@ -1,0 +1,21 @@
+{
+    "name": "TypeO.Runtime",
+    "rootNamespace": "TypeO",
+    "references": [
+        "TypeO.Core",
+        "Unity.InputSystem",
+        "Unity.AI.Navigation",
+        "Unity.Cinemachine",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

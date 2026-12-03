@@ -1,0 +1,30 @@
+# secrets
+.env
+*.env
+private/
+*.db
+# rebuildable output
+node_modules/
+bin/
+obj/
+dist/
+
+# Unity: rebuilt on every PC (owner yes 2026-12-03)
+src/game/Library/
+src/game/Temp/
+src/game/Logs/
+src/game/Build/
+src/game/UserSettings/
+src/game/*.csproj
+src/game/*.sln
+src/game/*.slnx
+# third-party art: downloaded again with tools/get-assets.ps1 + import-*.ps1 (store packs may never be shared raw)
+src/game/Assets/ThirdParty/
+src/game/Assets/ThirdParty.meta
+src/game/Assets/Game/Generated/
+src/game/Assets/Game/Generated.meta
+src/game/Assets/Game/Resources/Characters/
+src/game/Assets/Game/Resources/Characters.meta
+src/game/Assets/Game/Resources/Audio/music_*/
+src/game/Assets/Game/Resources/Audio/music_*.meta
+src/game/Assets/Game/Maps/World*

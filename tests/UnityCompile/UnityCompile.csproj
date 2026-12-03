@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Offline compile check of all game C# against the installed Unity 6.3 DLLs and package DLLs (no editor, no license).
+       Run: tools/compile.ps1. It only builds; nothing runs. Package DLLs come from PkgDlls (default: Games/3d Library). -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <NoWarn>CS0414;CS0649;CS0169;CS0067</NoWarn>
+    <UnityDir Condition="'$(UnityDir)'==''">C:\Program Files\Unity\Hub\Editor\6000.3.29f1\Editor\Data\Managed</UnityDir>
+    <PkgDlls Condition="'$(PkgDlls)'==''">$(MSBuildThisFileDirectory)..\..\..\..\Games\3d\src\Library\ScriptAssemblies</PkgDlls>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/game/Assets/Game/**/*.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="$(UnityDir)\UnityEngine\*.dll" Private="false" />
+    <!-- UnityEngine\ already holds the split UnityEditor.*Module.dll files; the old monolithic UnityEditor.dll would duplicate types -->
+    <Reference Include="$(PkgDlls)\Unity.Cinemachine.dll" Private="false" />
+    <Reference Include="$(PkgDlls)\Unity.InputSystem.dll" Private="false" />
+    <Reference Include="$(PkgDlls)\Unity.AI.Navigation.dll" Private="false" />
+    <Reference Include="$(PkgDlls)\Unity.RenderPipelines.Universal.Runtime.dll" Private="false" />
+    <Reference Include="$(PkgDlls)\Unity.RenderPipelines.Core.Runtime.dll" Private="false" />
+  </ItemGroup>
+</Project>
